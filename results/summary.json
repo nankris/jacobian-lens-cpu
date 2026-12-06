@@ -1,0 +1,193 @@
+{
+  "j": {
+    "rotation": {
+      "top1_mean": 0.999,
+      "top1_sd": 0.0022360679774997916,
+      "top5_mean": 1.0,
+      "top5_sd": 0.0,
+      "cosine_mean": 0.7270360139105689,
+      "cosine_sd": 0.0011712908183685448
+    },
+    "random": {
+      "top1_mean": 0.009,
+      "top1_sd": 0.007416198487095663,
+      "top5_mean": 0.029000000000000005,
+      "top5_sd": 0.009617692030835673,
+      "cosine_mean": 0.002113920422786067,
+      "cosine_sd": 0.005201739232595602
+    },
+    "no_rotation": {
+      "top1_mean": 0.011000000000000001,
+      "top1_sd": 0.008215838362577492,
+      "top5_mean": 0.036,
+      "top5_sd": 0.015165750888103102,
+      "cosine_mean": -0.0009020026111761861,
+      "cosine_sd": 0.0031101107035160823
+    },
+    "ridge": {
+      "top1_mean": 1.0,
+      "top1_sd": 0.0,
+      "top5_mean": 1.0,
+      "top5_sd": 0.0,
+      "cosine_mean": 0.7882099673060755,
+      "cosine_sd": 0.002231735191965772
+    }
+  },
+  "unembed": {
+    "rotation": {
+      "top1_mean": 1.0,
+      "top1_sd": 0.0,
+      "top5_mean": 1.0,
+      "top5_sd": 0.0,
+      "cosine_mean": 0.6197473236738743,
+      "cosine_sd": 0.009698909343891914
+    },
+    "random": {
+      "top1_mean": 0.005,
+      "top1_sd": 0.005,
+      "top5_mean": 0.026000000000000002,
+      "top5_sd": 0.008944271909999161,
+      "cosine_mean": 0.0004198983024265293,
+      "cosine_sd": 0.0027966486726518805
+    },
+    "no_rotation": {
+      "top1_mean": 0.005,
+      "top1_sd": 0.006123724356957945,
+      "top5_mean": 0.035,
+      "top5_sd": 0.005000000000000001,
+      "cosine_mean": 0.0041347652126531385,
+      "cosine_sd": 0.0009026273066306609
+    },
+    "ridge": {
+      "top1_mean": 1.0,
+      "top1_sd": 0.0,
+      "top5_mean": 1.0,
+      "top5_sd": 0.0,
+      "cosine_mean": 0.6553794735033767,
+      "cosine_sd": 0.009707943928887021
+    }
+  },
+  "steering": {
+    "rotation_0.5": {
+      "n": 150,
+      "median_rank_improvement": 2999.5,
+      "mean_probability_change": 0.05476220681020417,
+      "fraction_rank_improved": 1.0
+    },
+    "random_0.5": {
+      "n": 150,
+      "median_rank_improvement": -20.5,
+      "mean_probability_change": -1.2699317071943975e-06,
+      "fraction_rank_improved": 0.48
+    },
+    "rotation_1.0": {
+      "n": 150,
+      "median_rank_improvement": 3017.0,
+      "mean_probability_change": 0.4133601818844789,
+      "fraction_rank_improved": 1.0
+    },
+    "random_1.0": {
+      "n": 150,
+      "median_rank_improvement": -52.0,
+      "mean_probability_change": -2.0645999727738247e-06,
+      "fraction_rank_improved": 0.4666666666666667
+    }
+  },
+  "setup": {
+    "models": [
+      {
+        "id": "HuggingFaceTB/SmolLM2-135M",
+        "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "licence": "Apache-2.0",
+        "middle_layer": 15
+      },
+      {
+        "id": "EleutherAI/pythia-160m",
+        "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+        "licence": "Apache-2.0",
+        "middle_layer": 6
+      }
+    ],
+    "n_words": 1000,
+    "n_contexts": 2,
+    "paper_equations": [
+      1,
+      2
+    ],
+    "n_splits": 5,
+    "training_words_per_split": 800,
+    "test_words_per_split": 200,
+    "n_steering_words": 50,
+    "n_steering_prompts": 3,
+    "scales": [
+      0.5,
+      1.0
+    ],
+    "ridge_lambda": 0.1,
+    "threads": 4,
+    "device": "CPU",
+    "cpu_model": "Intel(R) Xeon(R) Processor",
+    "logical_cpus": 8,
+    "python": "3.13.5",
+    "vocabulary": "wordfreq 3.1.1, CC BY-SA 4.0 data; Apache-2.0 code"
+  },
+  "layers": [
+    {
+      "n_words": 300,
+      "train_words": 240,
+      "test_words": 60,
+      "depth_fraction": 0.25,
+      "model_layers": [
+        7,
+        2
+      ],
+      "top1_mean": 1.0,
+      "top1_sd": 0.0,
+      "per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "n_words": 300,
+      "train_words": 240,
+      "test_words": 60,
+      "depth_fraction": 0.5,
+      "model_layers": [
+        15,
+        6
+      ],
+      "top1_mean": 0.9966666666666667,
+      "top1_sd": 0.007453559924999322,
+      "per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        0.9833333333333333,
+        1.0
+      ]
+    },
+    {
+      "n_words": 300,
+      "train_words": 240,
+      "test_words": 60,
+      "depth_fraction": 0.75,
+      "model_layers": [
+        21,
+        8
+      ],
+      "top1_mean": 1.0,
+      "top1_sd": 0.0,
+      "per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ]
+}

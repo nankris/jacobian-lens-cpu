@@ -1,0 +1,4 @@
+import json, platform, os
+p='results/summary.json'; d=json.load(open(p)); words=json.load(open('words.local.json'))
+d['setup']={'models':[{'id':'HuggingFaceTB/SmolLM2-135M','revision':'93efa2f097d58c2a74874c7e644dbc9b0cee75a2','licence':'Apache-2.0','middle_layer':15},{'id':'EleutherAI/pythia-160m','revision':'50f5173d932e8e61f858120bcb800b97af589f46','licence':'Apache-2.0','middle_layer':6}],'n_words':len(words),'n_contexts':2,'paper_equations':[1,2],'n_splits':5,'training_words_per_split':800,'test_words_per_split':200,'n_steering_words':50,'n_steering_prompts':3,'scales':[0.5,1.0],'ridge_lambda':0.1,'threads':4,'device':'CPU','cpu_model':next((line.split(':',1)[1].strip() for line in open('/proc/cpuinfo') if line.startswith('model name')), 'unknown'),'logical_cpus':os.cpu_count(),'python':platform.python_version(),'vocabulary':'wordfreq 3.1.1, CC BY-SA 4.0 data; Apache-2.0 code'}
+json.dump(d,open(p,'w'),indent=2)

@@ -1,0 +1,104 @@
+[
+  {
+    "model": "HuggingFaceTB/SmolLM2-135M",
+    "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+    "layer": 15,
+    "input_tokens": 10,
+    "forward_seconds": 0.24550735202501528,
+    "elapsed_seconds": 2.4406789729982847,
+    "max_rss_kib": 1262208,
+    "measurements": [
+      {
+        "word": "apple",
+        "seconds": 0.07982853800058365,
+        "norm": 18.381378173828125
+      },
+      {
+        "word": "water",
+        "seconds": 0.11793555600161199,
+        "norm": 20.22317886352539
+      },
+      {
+        "word": "house",
+        "seconds": 0.1966112689988222,
+        "norm": 19.83328628540039
+      },
+      {
+        "word": "tree",
+        "seconds": 0.14204441200126894,
+        "norm": 19.008914947509766
+      },
+      {
+        "word": "light",
+        "seconds": 0.1230902909883298,
+        "norm": 21.643898010253906
+      },
+      {
+        "word": "book",
+        "seconds": 0.12484024299192242,
+        "norm": 20.224035263061523
+      },
+      {
+        "word": "music",
+        "seconds": 0.15627527399919927,
+        "norm": 21.031557083129883
+      },
+      {
+        "word": "time",
+        "seconds": 0.07511963498836849,
+        "norm": 21.630464553833008
+      }
+    ]
+  },
+  {
+    "model": "EleutherAI/pythia-160m",
+    "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+    "layer": 6,
+    "input_tokens": 10,
+    "forward_seconds": 0.3502104819926899,
+    "elapsed_seconds": 1.758919882006012,
+    "max_rss_kib": 1981532,
+    "measurements": [
+      {
+        "word": "apple",
+        "seconds": 0.07767406600760296,
+        "norm": 338.7207336425781
+      },
+      {
+        "word": "water",
+        "seconds": 0.06738984200637788,
+        "norm": 340.0393371582031
+      },
+      {
+        "word": "house",
+        "seconds": 0.1125366870110156,
+        "norm": 340.2514343261719
+      },
+      {
+        "word": "tree",
+        "seconds": 0.051476661988999695,
+        "norm": 339.22674560546875
+      },
+      {
+        "word": "light",
+        "seconds": 0.016230801003985107,
+        "norm": 340.29437255859375
+      },
+      {
+        "word": "book",
+        "seconds": 0.11316187400370836,
+        "norm": 338.99627685546875
+      },
+      {
+        "word": "music",
+        "seconds": 0.0820509209879674,
+        "norm": 340.44268798828125
+      },
+      {
+        "word": "time",
+        "seconds": 0.07495640999695752,
+        "norm": 341.3292541503906
+      }
+    ]
+  }
+]

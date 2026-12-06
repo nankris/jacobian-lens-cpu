@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "retrieval_rows": 8000,
+  "steering_rows": 600,
+  "checks": [
+    "finite vectors and cosine",
+    "row counts and rank bounds",
+    "steering uses held-out words",
+    "probability bounds",
+    "summary agrees with raw results"
+  ]
+}

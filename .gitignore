@@ -1,0 +1,15 @@
+.venv/
+.cache/
+__pycache__/
+words.local.json
+results/fit.local.npz
+paper.html
+paper.txt
+repo-one.txt
+repo-two.txt
+install*.log
+BRIEF.md
+STATUS.md
+draft*.md
+results/*.npz
+results/*.log
